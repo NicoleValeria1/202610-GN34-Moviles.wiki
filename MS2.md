@@ -43,6 +43,34 @@
 ---
 
 ### **Interview 2**
+- **Interviewer:** Alejandro Charry
+- **Hypothesis:** University students would use an app that provides personalized meal recommendations on campus if it helps them discover diverse food options, fits their budget, and saves time.
+- **Interview Purpose:** To understand how students choose where to eat on campus, their interest in food diversity, and whether they would use an app to receive or share meal recommendations.
+- **Questions & Purpose:**
+  | Question | Purpose of the question |
+  |----------|-------------------------|
+  | Can you tell me a little about yourself? | To understand the person’s background (student, semester, faculty). |
+  | How often do you eat on campus during the week? | To understand eating habits on campus. |
+  | Where do you usually eat when you are at the university? | To identify commonly used food places. |
+  | How do you usually decide where to eat on campus? | To understand the current decision-making process. |
+  | Do you feel there is enough variety in the university’s gastronomic offer? Why or why not? | To explore perceptions of diversity and satisfaction. |
+  | Have you ever wanted to try a new place on campus but didn’t know what to choose? | To identify pain points related to exploration. |
+  | [Question 2] | [Reason for asking] |
+| [Question 2] | [Reason for asking] |
+| [Question 2] | [Reason for asking] |
+| [Question 2] | [Reason for asking] |
+  | ... | ... |
+- **Recording:** [Link to audio/video file]
+- **Insights:**
+  | Insight | What? | Why? | How? | Who? |
+  |---------|-------|------|------|------|
+  | Insight 1 | [Description] | [Assumed motivation] | [Behavior/Process] | [User profile] |
+  | Insight 2 | [Description] | [Assumed motivation] | [Behavior/Process] | [User profile] |
+  | Insight 3 | [Description] | [Assumed motivation] | [Behavior/Process] | [User profile] |
+  | Insight 4 | [Description] | [Assumed motivation] | [Behavior/Process] | [User profile] |
+
+---
+### **Interview 3**
 - **Interviewer:** [Interviewer Name]
 - **Hypothesis:** [Hypothesis to validate/invalidate]
 - **Interview Purpose:** [Overall objective of the interview]
@@ -60,8 +88,6 @@
   | Insight 2 | [Description] | [Assumed motivation] | [Behavior/Process] | [User profile] |
   | Insight 3 | [Description] | [Assumed motivation] | [Behavior/Process] | [User profile] |
   | Insight 4 | [Description] | [Assumed motivation] | [Behavior/Process] | [User profile] |
-
----
 
 *(Repeat structure for all 6 interviews)*
 
