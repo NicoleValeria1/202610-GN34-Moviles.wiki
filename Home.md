@@ -1,4 +1,4 @@
-# GN34 – Mobile Application Development (ISIS-3510)
+# GN34 – Construcción de Aplicaciones Móviles (ISIS-3510)
 
 ## 👥 Team Members
 
