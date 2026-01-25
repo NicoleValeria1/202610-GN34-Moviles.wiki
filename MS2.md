@@ -55,10 +55,11 @@
   | How do you usually decide where to eat on campus? | To understand the current decision-making process. |
   | Do you feel there is enough variety in the university’s gastronomic offer? Why or why not? | To explore perceptions of diversity and satisfaction. |
   | Have you ever wanted to try a new place on campus but didn’t know what to choose? | To identify pain points related to exploration. |
-  | [Question 2] | [Reason for asking] |
-| [Question 2] | [Reason for asking] |
-| [Question 2] | [Reason for asking] |
-| [Question 2] | [Reason for asking] |
+  | How do you usually find out about new food places or meals at the university? | To understand current discovery channels. |
+  | What information would you like to know before trying a new place (price, waiting time, reviews, menu, etc.)? | To identify key features for the app. |
+  | Would you trust recommendations made by other students? Why? | To explore social influence and trust. |
+  | Would you use an app that recommends food places based on your preferences or past choices? | To validate interest in the app concept. |
+  | What would stop you from using an app like this? | To identify potential barriers or concerns. |
   | ... | ... |
 - **Recording:** [Link to audio/video file]
 - **Insights:**
