@@ -31,7 +31,7 @@
   | Would you be willing to try the app if it offered a discount? | To identify possible additional functionalities. |
   | What if the app required you to pick up food late in the evening? | To explore willingness in different situations. |
   | Why wouldn’t you use an app like this? | To identify possible problems. |
-- **Recording:** [Link to audio/video file]
+- **Recording:** https://github.com/user-attachments/assets/fd258c96-4fcb-4f8d-a8d5-f7cbda99a324
 - **Insights:**
   | Insight | What? | Why? | How? | Who? |
   |---------|-------|------|------|------|
