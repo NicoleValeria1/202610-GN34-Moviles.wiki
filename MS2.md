@@ -61,14 +61,15 @@
   | Would you use an app that recommends food places based on your preferences or past choices? | To validate interest in the app concept. |
   | What would stop you from using an app like this? | To identify potential barriers or concerns. |
   | ... | ... |
-- **Recording:** [Link to audio/video file]
+- **Recording:** [Interview-2.mp3](https://github.com/user-attachments/files/24849189/Interview-2.mp3)
 - **Insights:**
   | Insight | What? | Why? | How? | Who? |
   |---------|-------|------|------|------|
-  | Insight 1 | [Description] | [Assumed motivation] | [Behavior/Process] | [User profile] |
-  | Insight 2 | [Description] | [Assumed motivation] | [Behavior/Process] | [User profile] |
-  | Insight 3 | [Description] | [Assumed motivation] | [Behavior/Process] | [User profile] |
-  | Insight 4 | [Description] | [Assumed motivation] | [Behavior/Process] | [User profile] |
+  | Insight 1 | The student usually eats at the same well-known food places on campus and rarely tries new options. | Because she already knows what to expect from these places and does not have enough information or motivation to explore new options. Lack of visibility and guidance discourages her from trying something different. | She behaves in a routine-oriented way, choosing familiar chains and traditional restaurants. She seems cautious and avoids experimentation when it comes to food choices.| A psychology student in her ninth semester who spends a significant amount of time on campus and values certainty and familiarity in her daily decisions. |
+  | Insight 2 | The student perceives that there is enough gastronomic offer at the university, but she is not aware of most available options. | Because there is no clear or centralized way to discover all the available food places, making it hard for her to explore beyond her usual choices. | She acknowledges the diversity in theory, but in practice feels disconnected from it. Her knowledge of food options is limited to a few places she already knows. | A senior university student who is aware that options exist but lacks tools to easily access or compare them. |
+  | Insight 3 | The student relies heavily on recommendations, reviews, and prices before deciding to try a new place to eat. | Because food decisions involve money, time, and expectations, and she wants to reduce the risk of having a bad experience. | She carefully evaluates information such as prices and other people’s opinions, showing a though
+tful and selective decision-making process. | A budget-conscious student who values peer opinions and uses social proof to guide her choices. |
+  | Insight 4 | The student would be willing to use an app that recommends food places on campus based on preferences and student reviews. | Because such an app would make it easier to discover new places while still feeling confident about her choice. | She shows openness and enthusiasm toward the idea, as long as the app provides trustworthy reviews and does not overemphasize commercial or overly popular restaurants. | A digitally open student who trusts recommendations from other students and seeks practical tools to improve her campus experience. |
 
 ---
 ### **Interview 3**
