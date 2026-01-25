@@ -2,8 +2,8 @@
 
 1. **Food waste in Bogota:**
    - Food waste in Bogotá is a big problem. Restaurants and bakeries often make too much food. We want to test if people will use an app to buy or collect extra food before it is wasted.
-2. **Problem 2:**
-   - Brief description.
+2. **Univeristy gastronomic offer:**
+   - In the university context where all students would like to try diversity on their meals, we want to test if people would like to see recomendations, and recomend themselves a varity of places for meals.
 3. **Problem 3:**
    - Brief description.
 4. **Problem 4:**
