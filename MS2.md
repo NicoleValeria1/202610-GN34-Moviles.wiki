@@ -21,7 +21,6 @@
   | Question | Purpose of the question |
   |----------|-------------------------|
   | Can you tell me a little about yourself? | To understand the person's background. |
-  | What do you do during a normal day? | To learn about their routine and habits. |
   | How often do you eat outside or buy food from restaurants? | To know their frequency of eating out. |
   | Do you live alone or with family? | To understand their household size. |
   | Can you tell me about the last time you saw food being thrown away? | To start the topic and understand their experience. |
