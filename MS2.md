@@ -1,13 +1,74 @@
-<html>
-<body>
-<!--StartFragment--><html><head></head><body><h1>Mini Sprint 2 (MS2) – Identifying Problems</h1><hr><h2>📌 Selected Problems</h2><p>The team selected <strong>four problems</strong> to be explored during this mini sprint. Each problem was chosen based on its relevance, impact, and potential to be validated through user research.</p><h3>Problem 1 – Food Waste in Bogotá</h3><p><strong>Short description:</strong><br>Food waste is a significant environmental and social issue in Bogotá. Food businesses such as restaurants, cafés, and bakeries often prepare more food than what is ultimately sold, resulting in edible food being discarded. At the same time, consumers are frequently unaware of this waste or lack accessible ways to engage in food waste reduction practices.</p><hr><h4>Interview Template – Problem 1</h4><p><strong>Interview conducted by:</strong> <em>(Student name – to be defined)</em></p><h5>Hypothesis</h5><p>Consumers are aware that food waste exists, but their daily decisions are primarily driven by convenience, habits, and lack of visibility of alternatives, which prevents them from actively engaging in food waste reduction.</p><hr><h5>Interview Questions and Purpose</h5><h6>Introduction</h6><ul><li><p><em>Thank you for taking the time to participate in this interview. We are conducting academic research to understand people’s experiences related to food consumption and food waste. Do we have your permission to record this interview?</em></p><ul><li><p><strong>Purpose:</strong> Build rapport, explain the context, and obtain consent.</p></li></ul></li></ul><hr><h6>Background and Context (General Curiosity)</h6><ol><li><p><strong>Can you briefly describe yourself?</strong> (age range, occupation, daily routine related to food)</p><ul><li><p><strong>Purpose:</strong> Understand the interviewee’s context and lifestyle.</p></li></ul></li><li><p><strong>How often do you eat food prepared outside your home (restaurants, cafés, bakeries)?</strong></p><ul><li><p><strong>Purpose:</strong> Identify how frequently the interviewee interacts with food businesses.</p></li></ul></li></ol><hr><h6>Experience and Behavior (Focused Curiosity)</h6><ol start="3"><li><p><strong>Can you describe a recent situation where you bought prepared food outside your home?</strong></p><ul><li><p><strong>Purpose:</strong> Capture real behaviors and decision-making processes.</p></li></ul></li><li><p><strong>Have you ever noticed food being thrown away or left unsold in food businesses? Can you describe what you observed?</strong></p><ul><li><p><strong>Purpose:</strong> Explore awareness of food waste in real contexts.</p></li></ul></li><li><p><strong>Have you ever personally thrown away food you bought? What happened in that situation?</strong></p><ul><li><p><strong>Purpose:</strong> Identify personal habits and responsibility related to food waste.</p></li></ul></li></ol><hr><h6>Emotions and Perceptions (Focused Curiosity)</h6><ol start="6"><li><p><strong>How did you feel during that situation?</strong></p><ul><li><p><strong>Purpose:</strong> Understand emotional reactions connected to food waste.</p></li></ul></li><li><p><strong>What thoughts usually come to your mind when you see food being wasted?</strong></p><ul><li><p><strong>Purpose:</strong> Explore values and attitudes toward food waste.</p></li></ul></li></ol><hr><h6>Barriers and Reflection (Confrontational Curiosity)</h6><ol start="8"><li><p><strong>What do you think prevents people from reducing food waste in their daily lives?</strong></p><ul><li><p><strong>Purpose:</strong> Identify perceived barriers and limitations.</p></li></ul></li><li><p><strong>From your perspective, what challenges do food businesses face when trying to avoid wasting food?</strong></p><ul><li><p><strong>Purpose:</strong> Understand structural and systemic constraints.</p></li></ul></li></ol><hr><h6>Closing</h6><ol start="10"><li><p><strong>Is there anything else you would like to share about your experience with food consumption or food waste?</strong></p><ul><li><p><strong>Purpose:</strong> Allow additional insights to emerge.</p></li></ul></li></ol><hr><h2>🎯 Interview Planning</h2><h3>Hypothesis</h3><p>For each selected problem, the team formulated hypotheses to be validated or refuted through user interviews. These hypotheses focus on user behaviors, motivations, emotions, and perceived barriers.</p><ul><li><p><strong>Problem 1 – Hypothesis:</strong></p></li><li><p><strong>Problem 2 – Hypothesis:</strong></p></li><li><p><strong>Problem 3 – Hypothesis:</strong></p></li><li><p><strong>Problem 4 – Hypothesis:</strong></p></li></ul><hr><h3>Interview Objectives</h3><p>The interviews were designed to:</p><ul><li><p>Understand users’ real experiences related to the selected problems</p></li><li><p>Identify behaviors, emotions, and decision-making processes</p></li><li><p>Detect pain points and barriers</p></li><li><p>Generate insights grounded in real user experiences</p></li></ul><hr><h3>Interview Question Guide</h3><p>The following questions were used as a general guide. Questions were adapted depending on the problem being explored. All questions were designed following principles of general, focused, and confrontational curiosity.</p><h4>Introduction</h4><ul><li><p>Thank you for participating in this interview.</p></li><li><p>We are conducting academic research to better understand everyday problems.</p></li><li><p>Do we have your permission to record this interview?</p></li></ul><h4>Background and Context</h4><ol><li><p>Can you briefly describe yourself? (age range, occupation, relevant context)</p><ul><li><p><strong>Purpose:</strong> Understand the interviewee’s profile and context.</p></li></ul></li><li><p>How often do you encounter situations related to this problem?</p><ul><li><p><strong>Purpose:</strong> Identify frequency and relevance of the problem.</p></li></ul></li></ol><h4>Experience and Behavior</h4><ol start="3"><li><p>Can you describe a recent situation where you experienced this problem?</p><ul><li><p><strong>Purpose:</strong> Capture real behavior and concrete experiences.</p></li></ul></li><li><p>What actions did you take to deal with this situation?</p><ul><li><p><strong>Purpose:</strong> Understand current coping strategies.</p></li></ul></li><li><p>How did you feel during this experience?</p><ul><li><p><strong>Purpose:</strong> Explore emotional responses.</p></li></ul></li></ol><h4>Barriers and Reflection</h4><ol start="6"><li><p>What was the most frustrating part of this experience?</p><ul><li><p><strong>Purpose:</strong> Identify pain points.</p></li></ul></li><li><p>What do you think prevents people from handling this situation better?</p><ul><li><p><strong>Purpose:</strong> Reveal perceived barriers and constraints.</p></li></ul></li><li><p>Is there anything else you would like to share about this experience?</p><ul><li><p><strong>Purpose:</strong> Allow additional insights to emerge.</p></li></ul></li></ol><hr><h2>🎥 Interviews Conducted</h2><p>A total of <strong>six interviews</strong> were conducted, one per team member.</p><ul><li><p><strong>Interview 1:</strong> Video link / description</p></li><li><p><strong>Interview 2:</strong> Video link / description</p></li><li><p><strong>Interview 3:</strong> Video link / description</p></li><li><p><strong>Interview 4:</strong> Video link / description</p></li><li><p><strong>Interview 5:</strong> Video link / description</p></li><li><p><strong>Interview 6:</strong> Video link / description</p></li></ul><hr><h2>💡 Interview Insights – What? How? Why? Who?</h2><p>From each interview, <strong>four insights</strong> were extracted using the <em>What / How / Why / Who</em> framework.</p><h3>Interview 1 – Insights</h3>
-Situation | What? | How? | Why? | Who?
--- | -- | -- | -- | --
-1 |   |   |   |  
-2 |   |   |   |  
-3 |   |   |   |  
-4 |   |   |   |  
+## **1. Selected Problems**
 
-<hr><h2>🗺️ Journey Maps</h2><p>Based on the collected insights, the team created <strong>two Journey Maps</strong> representing key user experiences related to the selected problems.</p><h3>Journey Map 1 – Title</h3><ol><li><p>Step 1 – Action and context</p></li><li><p>Step 2 – Action and context</p></li><li><p>Step 3 – Action and context</p></li><li><p>Step 4 – Action and context</p></li><li><p>Step 5 – Action and context</p></li></ol><p><strong>Emotional Flow:</strong> Describe how the user feels throughout the journey.</p><hr><h3>Journey Map 2 – Title</h3><ol><li><p>Step 1 – Action and context</p></li><li><p>Step 2 – Action and context</p></li><li><p>Step 3 – Action and context</p></li><li><p>Step 4 – Action and context</p></li><li><p>Step 5 – Action and context</p></li></ol><p><strong>Emotional Flow:</strong> Describe how the user feels throughout the journey.</p><hr><blockquote><p>Mini Sprint 2 – Complete Template</p></blockquote></body></html><!--EndFragment-->
-</body>
-</html>
+1. **Problem 1:**
+   - Brief description.
+2. **Problem 2:**
+   - Brief description.
+3. **Problem 3:**
+   - Brief description.
+4. **Problem 4:**
+   - Brief description.
+
+---
+
+## **2. Interviews Conducted**
+
+### **Interview 1**
+- **Interviewer:** [Interviewer Name]
+- **Hypothesis:** [Hypothesis to validate/invalidate]
+- **Interview Purpose:** [Overall objective of the interview]
+- **Questions & Purpose:**
+  | Question | Purpose of the question |
+  |----------|-------------------------|
+  | [Question 1] | [Reason for asking] |
+  | [Question 2] | [Reason for asking] |
+  | ... | ... |
+- **Recording:** [Link to audio/video file]
+- **Insights:**
+  | Insight | What? | Why? | How? | Who? |
+  |---------|-------|------|------|------|
+  | Insight 1 | [Description] | [Assumed motivation] | [Behavior/Process] | [User profile] |
+  | Insight 2 | [Description] | [Assumed motivation] | [Behavior/Process] | [User profile] |
+  | Insight 3 | [Description] | [Assumed motivation] | [Behavior/Process] | [User profile] |
+  | Insight 4 | [Description] | [Assumed motivation] | [Behavior/Process] | [User profile] |
+
+---
+
+### **Interview 2**
+- **Interviewer:** [Interviewer Name]
+- **Hypothesis:** [Hypothesis to validate/invalidate]
+- **Interview Purpose:** [Overall objective of the interview]
+- **Questions & Purpose:**
+  | Question | Purpose of the question |
+  |----------|-------------------------|
+  | [Question 1] | [Reason for asking] |
+  | [Question 2] | [Reason for asking] |
+  | ... | ... |
+- **Recording:** [Link to audio/video file]
+- **Insights:**
+  | Insight | What? | Why? | How? | Who? |
+  |---------|-------|------|------|------|
+  | Insight 1 | [Description] | [Assumed motivation] | [Behavior/Process] | [User profile] |
+  | Insight 2 | [Description] | [Assumed motivation] | [Behavior/Process] | [User profile] |
+  | Insight 3 | [Description] | [Assumed motivation] | [Behavior/Process] | [User profile] |
+  | Insight 4 | [Description] | [Assumed motivation] | [Behavior/Process] | [User profile] |
+
+---
+
+*(Repeat structure for all 6 interviews)*
+
+---
+
+## **3. Journey Maps (2 per group)**
+
+### **Journey Map 1**
+- **Title:** [Process title]
+- **Description:** [Brief explanation]
+- **Image/Diagram:** [Link or attachment]
+- **Key Insights:** [List insights from the map]
+
+### **Journey Map 2**
+- **Title:** [Process title]
+- **Description:** [Brief explanation]
+- **Image/Diagram:** [Link or attachment]
+- **Key Insights:** [List insights from the map]
