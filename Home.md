@@ -3,6 +3,7 @@
 ## Team Members
 
 * Nicole Valeria Martínez Ventero - 202211099
+* Johan Alejandro Charry Acevedo - 202111151
 
 
 ---
