@@ -35,10 +35,10 @@
 - **Insights:**
   | Insight | What? | Why? | How? | Who? |
   |---------|-------|------|------|------|
-  | Insight 1 | [Description] | [Assumed motivation] | [Behavior/Process] | [User profile] |
-  | Insight 2 | [Description] | [Assumed motivation] | [Behavior/Process] | [User profile] |
-  | Insight 3 | [Description] | [Assumed motivation] | [Behavior/Process] | [User profile] |
-  | Insight 4 | [Description] | [Assumed motivation] | [Behavior/Process] | [User profile] |
+  | Insight 1 | She feels frustrated and sad seeing restaurants throw away edible food, knowing she could have eaten it the next day. | As a student living alone abroad with limited budget, she values food and hates waste. | She observes waste but feels powerless because there’s no easy way to “rescue” food as a customer. | College student, lives alone on a tight budget. |
+  | Insight 2 | She tried to get surplus food once, but the location was far and pickup time was too late, so she didn’t try again. | Convenience and safety are more important than saving money or reducing waste. | She prioritizes her time and security over extra effort, even if food is cheap or free. | Same student, values convenience and personal safety. |
+  | Insight 3 | She would use an app that offers cheap food options because she eats out only once a week due to tight budget. | Saving money is a strong motivator, especially as an exchange student with limited income. | She would actively search for affordable options if they were nearby and easy to access. | A student on a tight budget who often eats out and looks for cheap deals. |
+  | Insight 4 | Restaurant workers are forced to throw away unsold food due to store policy, even if they disagree with it. | Employees follow rules but feel conflicted about waste, especially knowing there are people in need. | They discard food at closing time, often without alternatives to redistribute it. | Restaurant employees, following protocols, possibly willing to donate if allowed. |
 
 ---
 
