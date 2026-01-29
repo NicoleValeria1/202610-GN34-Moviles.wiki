@@ -5,7 +5,7 @@
 2. **Univeristy gastronomic offer:**
    - In the university context where all students would like to try diversity on their meals, we want to test if people would like to see recomendations, and recomend themselves a varity of places for meals.
 3. **Problem 3:**
-   - Brief description.
+   - Daily commuting on university campuses causes congestion and high carbon emissions. We want ti test if people would be interested on an app that facilitates carpooling, ride sharing and green forms of transportation.
 4. **Problem 4:**
    - Brief description.
 
@@ -72,6 +72,42 @@
 
 ---
 ### **Interview 3**
+
+- **Interviewer:** Juan Esteban Quiroga
+- **Hypothesis:** University students will use a sustainable transportation app if it helps them save money, offers reliable alternatives to public transport, and supports environmentally friendly choices without adding extra costs.
+- **Interview Purpose:** To understand how a university student currently commutes to campus, identify pain points in daily transportation, and evaluate interest in sustainable mobility solutions such as ride sharing, micromobility, and cost-saving tools.
+
+- **Questions & Purpose:**
+
+| Question | Purpose of the question |
+|----------|-------------------------|
+| Can you tell me a little about yourself and your role at the university? | To understand the interviewee’s academic background and context. |
+| How do you usually commute to and from campus? | To identify current transportation methods. |
+| How often do you come to campus in a typical week? | To understand commuting frequency and dependency on transportation. |
+| Do you usually commute alone or with others? | To explore opportunities for ride sharing or social commuting. |
+| Can you tell me about the difficulties you experience when commuting to campus? | To identify pain points in the current transportation experience. |
+| How do you feel about the environmental impact of transportation on campus? | To assess environmental awareness and attitudes. |
+| Have you ever tried carpooling, biking, or using shared transportation? | To understand previous experience with sustainable options. |
+| What would be your first step if you wanted a more sustainable way to get to campus? | To understand perceived accessibility of sustainable alternatives. |
+| Would you be interested in using an app to coordinate shared transportation? | To evaluate openness to a digital solution. |
+| How interested would you be in renting or borrowing electric scooters or bicycles? | To measure interest in micromobility options. |
+| Would you use the app more if it helped you save money? | To evaluate the importance of financial incentives. |
+| What if sustainable transportation meant longer travel times? | To explore willingness to accept trade-offs. |
+| Why wouldn’t you use an app like this? | To identify barriers and deal-breakers. |
+
+- **Recording:** Interview audio (provided by the interviewer)
+
+- **Insights:**
+
+| Insight | What? | Why? | How? | Who? |
+|--------|-------|------|------|------|
+| Insight 1 | She relies entirely on public transportation to commute to campus, but the experience is consistently frustrating and exhausting. | She lives far from campus and lacks access to private transportation alternatives. | She plans her commute in advance but still faces frequent delays due to unreliable public transport. | University student who attends campus five days a week and lives far from campus without a private vehicle. |
+| Insight 2 | She is environmentally aware but feels constrained in her ability to choose sustainable transportation options. | Distance and limited personal resources restrict her mobility choices. | She continues using public transportation despite recognizing its environmental impact. | Environmentally conscious student with limited transportation alternatives. |
+| Insight 3 | She is highly interested in micromobility solutions, particularly electric scooters. | She seeks a more comfortable and less physically demanding commuting option. | She views scooters as more accessible and practical than bicycles. | Student without access to a bicycle, open to shared micromobility. |
+| Insight 4 | She would adopt a sustainable transportation app if it reduces costs but would avoid it if it adds financial burden. | She has a limited budget and compares new expenses with daily public transportation costs. | She evaluates transportation options primarily based on affordability. | Budget-conscious university student dependent on public transportation. |
+
+---
+### **Interview 4**
 - **Interviewer:** [Interviewer Name]
 - **Hypothesis:** [Hypothesis to validate/invalidate]
 - **Interview Purpose:** [Overall objective of the interview]
